@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "DAD1DF9D-AF21-4669-8C31-A292D7DAC22E"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "22B8AF66-E38E-4F92-9F89-2ED0EE133AEB"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "InstagramBeta/Core/Authentication/View/LoginView.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "11"
+            endingLineNumber = "11"
+            landmarkName = "LoginView"
+            landmarkType = "14">
+            <Locations>
+               <Location
+                  uuid = "22B8AF66-E38E-4F92-9F89-2ED0EE133AEB - 182f84bebb90408b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "property wrapper backing initializer of InstagramBeta.LoginView.viewModel : InstagramBeta.LoginViewModel"
+                  moduleName = "InstagramBeta.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/bobursobirjanov/Library/Mobile%20Documents/com~apple~CloudDocs/XCode/InstagramBeta/InstagramBeta/Core/Authentication/View/LoginView.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "22B8AF66-E38E-4F92-9F89-2ED0EE133AEB - e5a2de0bf96714a2"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "InstagramBeta.LoginView.viewModel.getter : InstagramBeta.LoginViewModel"
+                  moduleName = "InstagramBeta.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/bobursobirjanov/Library/Mobile%20Documents/com~apple~CloudDocs/XCode/InstagramBeta/InstagramBeta/Core/Authentication/View/LoginView.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "22B8AF66-E38E-4F92-9F89-2ED0EE133AEB - 618dd9bd09372a06"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "InstagramBeta.LoginView.$viewModel.getter : SwiftUI.ObservedObject&lt;InstagramBeta.LoginViewModel&gt;.Wrapper"
+                  moduleName = "InstagramBeta.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/bobursobirjanov/Library/Mobile%20Documents/com~apple~CloudDocs/XCode/InstagramBeta/InstagramBeta/Core/Authentication/View/LoginView.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "22B8AF66-E38E-4F92-9F89-2ED0EE133AEB - 55bf2f7e9d5a4149"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "default argument 0 of InstagramBeta.LoginView.init(viewModel: @autoclosure () -&gt; InstagramBeta.LoginViewModel) -&gt; InstagramBeta.LoginView"
+                  moduleName = "InstagramBeta.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/bobursobirjanov/Library/Mobile%20Documents/com~apple~CloudDocs/XCode/InstagramBeta/InstagramBeta/Core/Authentication/View/LoginView.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
